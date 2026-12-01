@@ -4,8 +4,6 @@ Dashboard WebGIS interaktif yang menampilkan persebaran fasilitas pelayanan publ
 
 Proyek ini dibuat dengan mengolah data spasial di **QGIS**, mengekspornya menjadi peta web dengan plugin **qgis2web** (berbasis **OpenLayers**), lalu mengembangkannya menjadi dashboard menggunakan HTML, CSS, dan JavaScript.
 
-![Tampilan dashboard](docs/screenshots/dashboard.png)
-
 ## Fitur
 
 - **Kartu statistik**: total fasilitas dan jumlah fasilitas pendidikan, pemerintahan, serta kesehatan.
